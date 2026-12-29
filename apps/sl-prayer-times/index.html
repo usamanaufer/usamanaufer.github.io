@@ -13,919 +13,298 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d5f98">
     <meta name="apple-itunes-app" content="app-id=6758813401">
-    <title>Sri Lanka Prayer Times - Apple Watch, ACJU Salah, Qibla &amp; Halal Finder</title>
+    <title>Sri Lanka Prayer Times today: Colombo, Kandy and all districts (ACJU)</title>
     <meta name="description"
-        content="Sri Lanka Prayer Times brings ACJU-based salah times, Apple Watch support, widgets, salah tracking, halal finder, Qibla finder, Islamic calendar, and district timings into one clean app.">
+        content="Today's Fajr, Dhuhr, Asr, Maghrib and Isha times for every district in Sri Lanka, from the ACJU timetable, with full months for 2026 and 2027. Free app for iPhone, Apple Watch and Android.">
     <link rel="canonical" href="https://usamanaufer.online/apps/sl-prayer-times/">
 
-    <!-- Favicon -->
     <link rel="icon" href="/apps/sl-prayer-times/favicon.png" type="image/png">
     <link rel="apple-touch-icon" href="/apps/sl-prayer-times/favicon.png">
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://usamanaufer.online/apps/sl-prayer-times/">
-    <meta property="og:title" content="Sri Lanka Prayer Times - Apple Watch, ACJU Salah, Qibla &amp; Halal Finder">
+    <meta property="og:title" content="Sri Lanka Prayer Times">
     <meta property="og:description"
-        content="Major update: Apple Watch app is now available, alongside ACJU-based prayer times, widgets, salah tracking, halal finder, Qibla finder, and district timings for Sri Lanka.">
-    <meta property="og:site_name" content="SL Prayer Times">
-    <meta property="og:image" content="https://usamanaufer.online/apps/sl-prayer-times/srilankaprayertimes.png?v=3">
-    <meta property="og:image:secure_url"
-        content="https://usamanaufer.online/apps/sl-prayer-times/srilankaprayertimes.png?v=3">
-    <meta property="og:image:width" content="512">
-    <meta property="og:image:height" content="512">
-    <meta property="og:image:type" content="image/png">
+        content="ACJU prayer times for every district in Sri Lanka, for 2026 and 2027. Free on iPhone, Apple Watch and Android, with no ads.">
+    <meta property="og:site_name" content="Sri Lanka Prayer Times">
+    <meta property="og:image" content="https://usamanaufer.online/apps/sl-prayer-times/img/share.jpg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="500">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://usamanaufer.online/apps/sl-prayer-times/">
-    <meta property="twitter:title" content="Sri Lanka Prayer Times - Apple Watch, ACJU Salah, Qibla &amp; Halal Finder">
-    <meta property="twitter:description"
-        content="Major update: Apple Watch app is now available, alongside ACJU-based prayer times, widgets, salah tracking, halal finder, Qibla finder, and district timings for Sri Lanka.">
-    <meta property="twitter:image"
-        content="https://usamanaufer.online/apps/sl-prayer-times/srilankaprayertimes.png?v=3">
-
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap"
-        rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Yaldevi:wght@300..700&amp;display=swap" rel="stylesheet">
+    <link rel="preload" href="./times.json" as="fetch" crossorigin>
+    <link rel="stylesheet" href="./site.css">
 
-    <!-- Styles -->
-    <link rel="stylesheet" href="./app.css">
-
-    <!-- Structured Data -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "SL Prayer Times",
+        "@type": "MobileApplication",
+        "name": "Sri Lanka Prayer Times & Azan",
         "operatingSystem": "iOS, watchOS, Android",
         "applicationCategory": "LifestyleApplication",
-        "featureList": [
-            "ACJU-based prayer times for Sri Lanka",
-            "Apple Watch app for wrist-first prayer times",
-            "Home screen and lock screen widgets",
-            "Salah tracking",
-            "Halal finder",
-            "Qibla finder",
-            "District-based prayer timings",
-            "Islamic calendar",
-            "Azan notifications"
-        ],
+        "softwareVersion": "6.1.0",
+        "url": "https://usamanaufer.online/apps/sl-prayer-times/",
+        "installUrl": "https://apps.apple.com/lk/app/sri-lanka-prayer-times-azan/id6758813401",
         "aggregateRating": {
             "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "ratingCount": "120"
+            "ratingValue": "4.7",
+            "ratingCount": "905"
         },
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "LKR"
-        }
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "LKR" }
     }
     </script>
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [{
-            "@type": "Question",
-            "name": "What is the most accurate prayer time app for Sri Lanka?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "SL Prayer Times is the most accurate app for Sri Lanka, using ACJU-verified calculations for 27 prayer regions including Colombo, Kandy, and Galle."
-            }
-        }, {
-            "@type": "Question",
-            "name": "How are prayer times calculated in Sri Lanka?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Prayer times in Sri Lanka are calculated based on the standards set by the All Ceylon Jamiyyathul Ulama (ACJU), which we strictly follow in our app."
-            }
-        }]
-    }
-    </script>
-
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
-        "itemListElement": [{
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Apps",
-            "item": "https://usamanaufer.online/"
-        },{
-            "@type": "ListItem",
-            "position": 2,
-            "name": "SL Prayer Times",
-            "item": "https://usamanaufer.online/apps/sl-prayer-times/"
-        }]
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Apps", "item": "https://usamanaufer.online/" },
+            { "@type": "ListItem", "position": 2, "name": "Sri Lanka Prayer Times", "item": "https://usamanaufer.online/apps/sl-prayer-times/" }
+        ]
     }
     </script>
 </head>
 
 <body>
-    <a href="#main" class="skip-link">Skip to content</a>
-    <div class="bg-gradient" aria-hidden="true"></div>
+    <a href="#timetable" class="skip">Skip to the timetable</a>
 
-    <div class="site-shell">
-        <!-- Navigation -->
-        <nav class="nav fade-up">
-            <div class="breadcrumb" aria-label="Breadcrumb">
-                <a href="../../">Apps</a>
-                <span class="separator">/</span>
-                <span class="current">Sri Lanka Prayer Times</span>
-            </div>
-            <div class="nav-actions">
-                <button onclick="openMissionModal()" class="nav-back">
-                    <i class="ri-heart-line" aria-hidden="true"></i>
-                    Mission
-                </button>
-                <a href="../../" class="nav-back" aria-label="Back to portfolio">
-                    <i class="ri-arrow-left-s-line" aria-hidden="true"></i>
-                    Back
-                </a>
+    <header class="sky" id="sky">
+        <div class="stars" aria-hidden="true"></div>
+        <nav class="nav wrap" aria-label="Main">
+            <a class="brand" href="./"><img src="./img/icon.webp" alt="" width="36" height="36">Sri Lanka Prayer Times</a>
+            <div class="nav-links">
+                <a href="#timetable">Timetable</a>
+                <a href="#new">What's new</a>
+                <a href="#features">Features</a>
+                <a href="#questions">Questions</a>
+                <a href="../../">More apps</a>
             </div>
         </nav>
 
-        <!-- Main Content -->
-        <main id="main">
-            <!-- Hero -->
-            <section class="hero">
-                <div class="hero-copy">
-                    <div class="hero-kicker fade-up">
-                        <img src="/apps/sl-prayer-times/app-icon.png" alt="" width="36" height="36">
-                        <span>Major update: Apple Watch app now available</span>
-                    </div>
-
-                    <h1 class="fade-up delay-1">Sri Lanka Prayer Times</h1>
-
-                    <p class="hero-description fade-up delay-2">
-                        ACJU-based salah times, Apple Watch support, widgets, Qibla, salah tracking, and halal places in one calm daily app.
-                    </p>
-
-                    <div class="download-group fade-up delay-3">
-                        <a href="https://apps.apple.com/lk/app/sri-lanka-prayer-times-azan/id6758813401"
-                            class="btn-download" aria-label="Download on App Store">
-                            <i class="ri-apple-fill" aria-hidden="true"></i>
-                            App Store
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=lk.usamanaufer.srilankaprayertime" class="btn-download btn-download-light"
-                            aria-label="Get it on Google Play">
-                            <i class="ri-google-play-fill" aria-hidden="true"></i>
-                            Google Play
-                        </a>
-                    </div>
-
-                    <div class="hero-proof fade-up delay-4" aria-label="Highlights">
-                        <span><i class="ri-shield-check-fill" aria-hidden="true"></i> ACJU based</span>
-                        <span><i class="ri-apple-fill" aria-hidden="true"></i> Apple Watch app</span>
-                        <span><i class="ri-map-pin-2-fill" aria-hidden="true"></i> 27 prayer regions</span>
-                        <span><i class="ri-megaphone-fill" aria-hidden="true"></i> Azan alerts</span>
-                    </div>
+        <div class="hero wrap">
+            <div>
+                <h1>Prayer times in
+                    <span class="pick">
+                        <span class="pick-name" id="pick-name" aria-hidden="true">Colombo</span>
+                        <select id="district" aria-label="District"><option value="colombo">Colombo</option></select>
+                    </span>
+                </h1>
+                <div class="stores">
+                    <a class="store" href="https://apps.apple.com/lk/app/sri-lanka-prayer-times-azan/id6758813401"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.6734 7.2221C10.7974 7.2221 9.44138 6.2261 8.01338 6.2621C6.12938 6.2861 4.40138 7.3541 3.42938 9.0461C1.47338 12.4421 2.92538 17.4581 4.83338 20.2181C5.76938 21.5621 6.87338 23.0741 8.33738 23.0261C9.74138 22.9661 10.2694 22.1141 11.9734 22.1141C13.6654 22.1141 14.1454 23.0261 15.6334 22.9901C17.1454 22.9661 18.1054 21.6221 19.0294 20.2661C20.0974 18.7061 20.5414 17.1941 20.5654 17.1101C20.5294 17.0981 17.6254 15.9821 17.5894 12.6221C17.5654 9.8141 19.8814 8.4701 19.9894 8.4101C18.6694 6.4781 16.6414 6.2621 15.9334 6.2141C14.0854 6.0701 12.5374 7.2221 11.6734 7.2221ZM14.7934 4.3901C15.5734 3.4541 16.0894 2.1461 15.9454 0.850098C14.8294 0.898098 13.4854 1.5941 12.6814 2.5301C11.9614 3.3581 11.3374 4.6901 11.5054 5.9621C12.7414 6.0581 14.0134 5.3261 14.7934 4.3901Z"/></svg><span>Get it for</span> iPhone</a>
+                    <a class="store" href="https://play.google.com/store/apps/details?id=lk.usamanaufer.srilankaprayertime"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.60972 1.81396L13.793 12L3.61082 22.1864C3.41776 22.1048 3.24866 21.962 3.13555 21.7667C3.0474 21.6144 3.00098 21.4416 3.00098 21.2656V2.73453C3.00098 2.32109 3.25188 1.96625 3.60972 1.81396ZM14.5 12.707L16.802 15.009L5.86498 21.342L14.5 12.707ZM17.699 9.50896L20.5061 11.1347C20.9841 11.4114 21.1473 12.0232 20.8705 12.5011C20.783 12.6523 20.6574 12.778 20.5061 12.8655L17.698 14.491L15.207 12L17.699 9.50896ZM5.86498 2.65796L16.803 8.98996L14.5 11.293L5.86498 2.65796Z"/></svg><span>Get it for</span> Android</a>
                 </div>
-
-                <div class="hero-visual fade-up delay-2" aria-label="App preview">
-                    <img class="mockup-image hero-mockup" src="./screenshots/main.png"
-                        alt="Sri Lanka Prayer Times app showing today's prayer times" width="1530" height="3036">
-                </div>
-            </section>
-
-            <section class="quick-features reveal" aria-label="Core features">
-                <a href="#apple-watch" class="quick-feature">
-                    <i class="ri-apple-fill" aria-hidden="true"></i>
-                    <span>Apple Watch</span>
-                </a>
-                <a href="#widgets" class="quick-feature">
-                    <i class="ri-layout-4-line" aria-hidden="true"></i>
-                    <span>Widgets</span>
-                </a>
-                <a href="#track-salah" class="quick-feature">
-                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
-                    <span>Track Salah</span>
-                </a>
-                <a href="#halal-finder" class="quick-feature">
-                    <i class="ri-restaurant-line" aria-hidden="true"></i>
-                    <span>Halal Finder</span>
-                </a>
-                <a href="#qibla-finder" class="quick-feature">
-                    <i class="ri-compass-3-line" aria-hidden="true"></i>
-                    <span>Qibla Finder</span>
-                </a>
-            </section>
-
-            <section id="apple-watch" class="watch-update reveal" aria-labelledby="watch-update-heading">
-                <div class="watch-update-media">
-                    <img src="./screenshots/watch-ultra-arch-landscape-1920.png"
-                        alt="Apple Watch version of Sri Lanka Prayer Times showing Colombo prayer times"
-                        loading="lazy" width="1920" height="1080">
-                </div>
-
-                <div class="watch-update-copy">
-                    <div class="section-eyebrow">Major update</div>
-                    <h2 id="watch-update-heading">Apple Watch app is now available.</h2>
-                    <p>Check Sri Lankan prayer times from your wrist, with a clean watch interface built for quick glances through the day.</p>
-                    <div class="watch-actions">
-                        <a href="https://apps.apple.com/lk/app/sri-lanka-prayer-times-azan/id6758813401"
-                            class="btn-download" aria-label="Update or download Sri Lanka Prayer Times on the App Store">
-                            <i class="ri-apple-fill" aria-hidden="true"></i>
-                            Update on App Store
-                        </a>
-                    </div>
-                </div>
-
-                <div class="watch-update-detail">
-                    <div class="watch-portrait">
-                        <img src="./screenshots/watch-ultra-arch-portrait-hero.png"
-                            alt="Apple Watch Ultra displaying Colombo Fajr, Sunrise, and Dhuhr prayer times"
-                            loading="lazy" width="941" height="1672">
-                    </div>
-                    <ul class="watch-list">
-                        <li><i class="ri-time-line" aria-hidden="true"></i> Daily prayer times on your wrist</li>
-                        <li><i class="ri-map-pin-2-line" aria-hidden="true"></i> District-aware timing support</li>
-                        <li><i class="ri-eye-line" aria-hidden="true"></i> Large, glanceable watch layout</li>
-                    </ul>
-                </div>
-            </section>
-
-            <!-- Live Prayer Times -->
-            <section id="prayer-times" class="prayer-times reveal" aria-labelledby="prayer-times-heading">
-                <div class="section-eyebrow">Today in Sri Lanka</div>
-                <div class="prayer-layout">
-                    <div class="section-copy">
-                        <h2 id="prayer-times-heading">Check prayer times before you download.</h2>
-                        <p>Choose any district and preview today's Fajr, Dhuhr, Asr, Maghrib, and Isha timings.</p>
-                    </div>
-
-                    <div class="prayer-card">
-                        <div class="prayer-card-header">
-                            <div class="district-selector">
-                                <i class="ri-map-pin-2-fill" aria-hidden="true"></i>
-                                <select id="district-select" aria-label="Select District">
-                                    <option value="colombo">Colombo</option>
-                                    <option value="kandy">Kandy</option>
-                                    <option value="galle">Galle</option>
-                                    <option value="jaffna">Jaffna</option>
-                                    <option value="gampaha">Gampaha</option>
-                                    <option value="kalutara">Kalutara</option>
-                                    <option value="matale">Matale</option>
-                                    <option value="nuwara-eliya">Nuwara Eliya</option>
-                                    <option value="matara">Matara</option>
-                                    <option value="hambantota">Hambantota</option>
-                                    <option value="mannar">Mannar</option>
-                                    <option value="vavuniya">Vavuniya</option>
-                                    <option value="mullaittivu">Mullaittivu</option>
-                                    <option value="batticaloa">Batticaloa</option>
-                                    <option value="ampara">Ampara</option>
-                                    <option value="trincomalee">Trincomalee</option>
-                                    <option value="kurunegala">Kurunegala</option>
-                                    <option value="puttalam">Puttalam</option>
-                                    <option value="anuradhapura">Anuradhapura</option>
-                                    <option value="polonnaruwa">Polonnaruwa</option>
-                                    <option value="badulla">Badulla</option>
-                                    <option value="moneragala">Moneragala</option>
-                                    <option value="ratnapura">Ratnapura</option>
-                                    <option value="kegalle">Kegalle</option>
-                                    <option value="kilinochchi">Kilinochchi</option>
-                                </select>
-                            </div>
-                            <div class="current-date" id="display-date">Loading...</div>
-                        </div>
-
-                        <div class="next-prayer-highlight">
-                            <span class="label">Next Prayer</span>
-                            <h3 id="next-prayer-name">--:--</h3>
-                            <div class="countdown" id="prayer-countdown">--:--:--</div>
-                        </div>
-
-                        <div class="prayer-grid" id="prayer-grid">
-                            <div class="prayer-item" data-prayer="fajr">
-                                <span class="p-name">Fajr</span>
-                                <span class="p-time">--:--</span>
-                            </div>
-                            <div class="prayer-item" data-prayer="sunrise">
-                                <span class="p-name">Sunrise</span>
-                                <span class="p-time">--:--</span>
-                            </div>
-                            <div class="prayer-item" data-prayer="dhuhr">
-                                <span class="p-name">Dhuhr</span>
-                                <span class="p-time">--:--</span>
-                            </div>
-                            <div class="prayer-item" data-prayer="asr">
-                                <span class="p-name">Asr</span>
-                                <span class="p-time">--:--</span>
-                            </div>
-                            <div class="prayer-item" data-prayer="maghrib">
-                                <span class="p-name">Maghrib</span>
-                                <span class="p-time">--:--</span>
-                            </div>
-                            <div class="prayer-item" data-prayer="isha">
-                                <span class="p-name">Isha</span>
-                                <span class="p-time">--:--</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Feature Showcase -->
-            <section class="feature-showcase" aria-labelledby="features-heading">
-                <div class="section-header">
-                    <div class="section-eyebrow">Features</div>
-                    <h2 id="features-heading">Everything useful, without clutter.</h2>
-                    <p>Prayer times are the center. The rest is built around daily Sri Lankan Muslim life.</p>
-                </div>
-
-                <article class="feature-story reveal" id="widgets">
-                    <div class="feature-media">
-                        <img class="mockup-image" src="./screenshots/widgets.png"
-                            alt="Sri Lanka Prayer Times widgets and lock screen widgets preview" loading="lazy"
-                            width="1530" height="3036">
-                    </div>
-                    <div class="feature-copy">
-                        <span class="feature-number">01</span>
-                        <h3>Widgets that keep salah visible.</h3>
-                        <p>Lock screen and home screen widgets help you glance at the next prayer without opening the
-                            app.</p>
-                        <ul class="feature-list">
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Next prayer countdown</li>
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Daily prayer schedule</li>
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Designed for quick checks</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="feature-story feature-story-reverse reveal" id="track-salah">
-                    <div class="feature-media">
-                        <img class="mockup-image" src="./screenshots/prayer-tracker.png"
-                            alt="Salah tracking screen in the app" loading="lazy" width="1530" height="3036">
-                    </div>
-                    <div class="feature-copy">
-                        <span class="feature-number">02</span>
-                        <h3>Track Salah with a gentle daily rhythm.</h3>
-                        <p>Mark completed prayers and build awareness across the day without turning worship into a
-                            noisy dashboard.</p>
-                        <ul class="feature-list">
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Simple completion tracking</li>
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Clear daily progress</li>
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Built around the five prayers</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="feature-story reveal" id="halal-finder">
-                    <div class="feature-media">
-                        <img class="mockup-image" src="./screenshots/halal-finder.png"
-                            alt="Halal finder screen showing halal places in Sri Lanka" loading="lazy" width="1530"
-                            height="3036">
-                    </div>
-                    <div class="feature-copy">
-                        <span class="feature-number">03</span>
-                        <h3>HAC finder in your phone.</h3>
-                        <p>Halal finder helps you to have HAC finder always available in your phone.</p>
-                        <ul class="feature-list">
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Place discovery</li>
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Built into the prayer app</li>
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Useful while travelling</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="feature-story feature-story-reverse reveal" id="qibla-finder">
-                    <div class="feature-media">
-                        <img class="mockup-image" src="./screenshots/qibl-afinder.png"
-                            alt="Qibla finder compass screen" loading="lazy" width="1530" height="3036">
-                    </div>
-                    <div class="feature-copy">
-                        <span class="feature-number">04</span>
-                        <h3>Find the Qibla wherever you are.</h3>
-                        <p>A clear compass view gives you the direction for prayer at home, at work, or while travelling.
-                        </p>
-                        <ul class="feature-list">
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Direction-first compass</li>
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Works across Sri Lanka</li>
-                            <li><i class="ri-check-line" aria-hidden="true"></i> Calm, readable interface</li>
-                        </ul>
-                    </div>
-                </article>
-            </section>
-
-            <section class="district-band reveal" aria-labelledby="districts-heading">
-                <div class="district-copy">
-                    <div class="section-eyebrow">Local accuracy</div>
-                    <h2 id="districts-heading">Timings for all 27 prayer regions.</h2>
-                    <p>Switch from Colombo to Kandy, Galle, Jaffna, Batticaloa, Puttalam, or any Sri Lankan district
-                        with district-based prayer times.</p>
-                </div>
-                <div class="district-stat" aria-label="Sri Lanka district coverage">
-                    <strong>27</strong>
-                    <span>Sri Lankan prayer regions covered</span>
-                </div>
-            </section>
-
-            <section class="included reveal" aria-labelledby="included-heading">
-                <div class="section-header">
-                    <div class="section-eyebrow">Also included</div>
-                    <h2 id="included-heading">The details a daily prayer app needs.</h2>
-                </div>
-                <div class="included-grid">
-                    <article>
-                        <i class="ri-notification-3-line" aria-hidden="true"></i>
-                        <h3>Azan alerts</h3>
-                        <p>Timely reminders for each prayer.</p>
-                    </article>
-                    <article>
-                        <i class="ri-calendar-line" aria-hidden="true"></i>
-                        <h3>Islamic calendar</h3>
-                        <p>Hijri dates and important Islamic moments.</p>
-                    </article>
-                    <article>
-                        <i class="ri-wifi-off-line" aria-hidden="true"></i>
-                        <h3>Offline friendly</h3>
-                        <p>Prayer data stays available when signal is weak.</p>
-                    </article>
-                    <article>
-                        <i class="ri-advertisement-line" aria-hidden="true"></i>
-                        <h3>No ads</h3>
-                        <p>A clean app for a sacred daily routine.</p>
-                    </article>
-                </div>
-            </section>
-
-            <section class="reviews reveal" aria-labelledby="reviews-heading">
-                <div class="reviews-copy">
-                    <div class="section-eyebrow">App Store reviews</div>
-                    <h2 id="reviews-heading">Loved for accuracy, clean design, and no ads.</h2>
-                    <p>Selected from clear, fully positive App Store feedback about the daily prayer experience.</p>
-                </div>
-
-                <div class="rating-lockup-container">
-                    <div class="rating-lockup">
-                        <strong>4.7</strong>
-                        <span>out of 5</span>
-                        <small>523 App Store ratings</small>
-                    </div>
-                </div>
-
-                <div class="reviews-grid">
-                    <article class="review-quote" style="--item-index: 0">
-                        <div class="review-stars" aria-label="5 out of 5 stars">
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                        </div>
-                        <h3>Truly impressed</h3>
-                        <p>"Ma Sha Allah I'm truly impressed... This is the first time in Sri Lanka that I've experienced such accurate, district-based Azan times. Highly recommended."</p>
-                        <footer>
-                            <span>Briaaaan.</span>
-                        </footer>
-                    </article>
-
-                    <article class="review-quote" style="--item-index: 1">
-                        <div class="review-stars" aria-label="5 out of 5 stars">
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                        </div>
-                        <h3>Marvelous job</h3>
-                        <p>"Marvelous job and very thoughtful of you to come up with such a great idea. Top App and has all the features needed for an app."</p>
-                        <footer>
-                            <span>Kandygs</span>
-                        </footer>
-                    </article>
-
-                    <article class="review-quote" style="--item-index: 2">
-                        <div class="review-stars" aria-label="5 out of 5 stars">
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                        </div>
-                        <h3>Simply the best</h3>
-                        <p>"Simply the easiest and best app. Absolutely love the widget feature. Makes checking prayer times so much easier during the day."</p>
-                        <footer>
-                            <span>Maab7</span>
-                        </footer>
-                    </article>
-
-                    <article class="review-quote" style="--item-index: 3">
-                        <div class="review-stars" aria-label="5 out of 5 stars">
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                        </div>
-                        <h3>Beautiful UI/UX</h3>
-                        <p>"Thank you for a wonderful app &amp; your UI/UX design, especially for the Muslims. Really appreciated for your hard work!"</p>
-                        <footer>
-                            <span>AQ💎</span>
-                        </footer>
-                    </article>
-
-                    <article class="review-quote" style="--item-index: 4">
-                        <div class="review-stars" aria-label="5 out of 5 stars">
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                        </div>
-                        <h3>Thoughtfully made</h3>
-                        <p>"A perfect app which I have been looking for.. really amazing. Thoughtfully made and definitely better than all the other apps I have used."</p>
-                        <footer>
-                            <span>Zara (2)</span>
-                        </footer>
-                    </article>
-
-                    <article class="review-quote" style="--item-index: 5">
-                        <div class="review-stars" aria-label="5 out of 5 stars">
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                            <i class="ri-star-fill" aria-hidden="true"></i>
-                        </div>
-                        <h3>Amazing Initiative</h3>
-                        <p>"Amazing Initiative... A very helpful project for Sri Lankan Muslims. May Allah reward you for your efforts and keep this project growing."</p>
-                        <footer>
-                            <span>Ammarah.</span>
-                        </footer>
-                    </article>
-                </div>
-            </section>
-
-
-            <!-- CTA -->
-            <section class="cta reveal" aria-labelledby="cta-heading">
-                <div class="cta-copy">
-                    <h2 id="cta-heading">Download Sri Lanka Prayer Times free.</h2>
-                    <p>ACJU-based prayer times, Apple Watch support, widgets, salah tracking, halal finder, and Qibla finder for Sri Lanka.</p>
-                </div>
-                <div class="cta-buttons">
-                    <a href="https://apps.apple.com/lk/app/sri-lanka-prayer-times-azan/id6758813401"
-                        class="btn-download" aria-label="Download on App Store">
-                        <i class="ri-apple-fill" aria-hidden="true"></i> App Store
-                    </a>
-                    <a href="https://play.google.com/store/apps/details?id=lk.usamanaufer.srilankaprayertime" class="btn-download btn-download-light"
-                        aria-label="Get it on Google Play">
-                        <i class="ri-google-play-fill" aria-hidden="true"></i> Google Play
-                    </a>
-                </div>
-            </section>
-        </main>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <nav class="footer-links" aria-label="Footer">
-                <a href="./privacy/">Privacy Policy</a>
-                <a href="mailto:contact@usamanaufer.online">Support</a>
-                <a href="../../">More Apps</a>
-            </nav>
-            <p class="footer-copy">Built by <b>TeaPodu</b> for all Sri Lankans</p>
-            <button class="btn-link-subtle" onclick="openMissionModal()">About Our Mission</button>
-        </footer>
-    </div>
-
-    <!-- Mission Modal -->
-    <div id="mission-modal" class="modal-backdrop" aria-hidden="true"
-        onclick="if(event.target === this) closeMissionModal()">
-        <div class="mission-modal-card">
-            <div class="modal-header">
-                <h2>About Our Mission</h2>
-                <button class="btn-close" onclick="closeMissionModal()">
-                    <i class="ri-close-line"></i>
-                </button>
             </div>
-            <div class="mission-content">
-                <div class="mission-icon">
-                    <div class="heart-glow-small">
-                        <i class="ri-heart-3-fill"></i>
-                    </div>
-                </div>
-                <p class="mission-text">
-                    <b>SL Prayer Times</b> is a labor of love, built to provide the most accurate spiritual tools for
-                    every Sri Lankan.
-                </p>
-                <div class="mission-grid">
-                    <div class="mission-item">
-                        <i class="ri-user-line"></i>
-                        <span>Solo Developer</span>
-                    </div>
-                    <div class="mission-item">
-                        <i class="ri-advertisement-line"></i>
-                        <span>Zero Ads</span>
-                    </div>
-                    <div class="mission-item">
-                        <i class="ri-book-open-line"></i>
-                        <span>ACJU Sourced</span>
-                    </div>
-                    <div class="mission-item">
-                        <i class="ri-shield-check-line"></i>
-                        <span>Privacy Focused</span>
-                    </div>
-                    <div class="mission-item">
-                        <i class="ri-flag-line"></i>
-                        <span>Made in Lanka</span>
-                    </div>
-                    <div class="mission-item">
-                        <i class="ri-money-dollar-circle-line"></i>
-                        <span>100% Free</span>
-                    </div>
-                </div>
-                <p class="mission-subtext">
-                    We are committed to keeping this experience premium, clean, and accessible to everyone. Thank you
-                    for being part of our community.
-                </p>
+            <div class="next">
+                <p id="next-label">Next prayer</p>
+                <p class="count" id="count" role="timer">&nbsp;</p>
+                <p id="today">&nbsp;</p>
             </div>
         </div>
-    </div>
 
+        <div class="scene" id="scene">
+            <div class="land" aria-hidden="true"></div>
+            <svg class="curve" aria-hidden="true"><path id="path"/></svg>
+            <svg class="mosque" viewBox="0 0 320 170" aria-hidden="true">
+                <path d="M0 170v-3h22V62h-3v-5h4V44l5-16 5 16v13h4v5h-3v45h26v-8c0-14 8-20 14-28 6 8 14 14 14 28v8h14v-9c0-34 26-46 58-78 32 32 58 44 58 78v9h14v-8c0-14 8-20 14-28 6 8 14 14 14 28v8h26V62h-3v-5h4V44l5-16 5 16v13h4v5h-3v105h22v3z"/>
+                <path d="M159 0h2v22h-2z"/>
+                <g class="lit"><path d="M146 170v-30c0-9 7-13 14-20 7 7 14 11 14 20v30zM106 170v-22c0-6 4-9 9-14 5 5 9 8 9 14v22zM196 170v-22c0-6 4-9 9-14 5 5 9 8 9 14v22zM66 170v-20c0-5 4-8 8-12 4 4 8 7 8 12v20zM238 170v-20c0-5 4-8 8-12 4 4 8 7 8 12v20z"/></g>
+            </svg>
+            <div id="dots" aria-hidden="true"></div>
+            <input type="range" id="scrub" min="0" max="1439" step="1" value="720" aria-label="Move the sun through the day">
+            <div class="sun" id="sun" aria-hidden="true"><span id="sun-time"></span></div>
+        </div>
 
-    <script>
-        let prayerData = null;
-        let timerInterval = null;
+        <div class="ground wrap">
+            <ol class="today-times" id="today-times" aria-label="Today's times"></ol>
+            <p class="hint"><span id="hint">Drag the sun to see the day pass.</span>
+                <button type="button" id="now" hidden>Back to now</button></p>
+        </div>
+    </header>
 
-        async function initPrayerTimes() {
-            const districtSelect = document.getElementById('district-select');
-            if (!districtSelect) return;
+    <main>
+        <section class="wrap timetable" id="timetable" aria-labelledby="timetable-h">
+            <div class="tt-head">
+                <h2 id="timetable-h">Timetable</h2>
+                <div class="months">
+                    <button type="button" id="prev" aria-label="Previous month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+                    <span id="month" aria-live="polite"></span>
+                    <button type="button" id="nextm" aria-label="Next month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+                </div>
+            </div>
+            <table>
+                <thead><tr><th scope="col">Date</th><th scope="col">Fajr</th><th scope="col">Sunrise</th><th scope="col">Dhuhr</th><th scope="col">Asr</th><th scope="col">Maghrib</th><th scope="col">Isha</th></tr></thead>
+                <tbody id="rows"></tbody>
+            </table>
+            <div class="tt-foot">
+                <button type="button" class="plain" id="more"></button>
+                <button type="button" class="plain" id="print">Print this month</button>
+                <p id="source">Times are published by the <a href="https://www.acju.lk/prayer-times/">All Ceylon Jamiyyathul Ulama</a>. ACJU confirmed that its 2026 timetable also applies to 2027.</p>
+            </div>
+            <noscript><p>The timetable needs JavaScript. You can also read it on <a href="https://www.acju.lk/prayer-times/">ACJU's website</a>.</p></noscript>
+        </section>
 
-            updateDisplayDate();
+        <section class="new" id="new" aria-labelledby="new-h">
+            <div class="wrap">
+                <div class="lead">
+                    <h2 id="new-h">New in version 6.1</h2>
+                    <p>Released on 28 December 2026 for iPhone, Apple Watch and Android.</p>
+                </div>
+                <div class="trio">
+                    <article>
+                        <div class="phone"><img src="./img/tasbih.webp" alt="Tasbih counter showing 21 of 33 above a ring of wooden beads" width="640" height="1391" loading="lazy"></div>
+                        <h3>A tasbih with 3D beads</h3>
+                        <p>Tap or pull the beads and they move like real ones. Unlock new beads as you count and take on challenges.</p>
+                    </article>
+                    <article id="halal-finder">
+                        <div class="phone"><img src="./img/halal.webp" alt="Halal finder listing certified brands" width="640" height="1391" loading="lazy"></div>
+                        <h3>A clearer Halal finder</h3>
+                        <p>Look up a brand to see if it is certified or cancelled, what its certificate leaves out, and how to reach the company.</p>
+                    </article>
+                    <article>
+                        <div class="phone"><img src="./img/garden.webp" alt="Your garden, showing a tall tree at level 5 and six milestones" width="640" height="1391" loading="lazy"></div>
+                        <h3>A garden that grows as you pray</h3>
+                        <p>It follows the light outside, from Fajr to night. Missed prayers take nothing away.</p>
+                    </article>
+                </div>
+                <p class="also">This version also brings free backups to your own iCloud or Google Drive, notifications you can snooze or answer with "I prayed", and a new Quran page.</p>
+            </div>
+        </section>
 
-            try {
-                const response = await fetch('./prayer_data.json');
-                if (!response.ok) throw new Error(`Prayer data request failed: ${response.status}`);
+        <section class="ramadan" aria-labelledby="ramadan-h">
+            <div class="wrap ramadan-in">
+                <div>
+                    <h2 id="ramadan-h">Ready for Ramadan</h2>
+                    <p>When Ramadan begins, the app, its widgets and the Apple Watch app change by themselves. Suhoor, Iftar, your fasts and your Quran reading sit together in one card.</p>
+                    <p id="ramadan-date">Ramadan 1448 is expected around 8 February 2027, depending on the moon.</p>
+                </div>
+                <div class="r-widgets">
+                    <img src="./img/w-countdown-ramadan.webp" alt="Widget counting down to Iftar at 6:23 PM" width="400" height="400" loading="lazy">
+                    <img src="./img/w-minimal-ramadan.webp" alt="Widget showing Maghrib at 6:23 with lanterns" width="400" height="400" loading="lazy">
+                    <img class="wide" src="./img/w-schedule-ramadan.webp" alt="Ramadan widget with all of today's prayer times" width="720" height="336" loading="lazy">
+                </div>
+            </div>
+        </section>
 
-                prayerData = await response.json();
+        <section class="wrap features" id="features" aria-labelledby="features-h">
+            <h2 id="features-h">For the rest of your day</h2>
+            <div class="tour">
+                <div class="tour-list" role="tablist" aria-label="App features" aria-orientation="vertical">
+                    <button type="button" role="tab" id="t-home" aria-controls="tour-panel" aria-selected="true" data-img="home" data-alt="Home screen with a countdown to Asr and today's prayers"><b>Azan and reminders</b><span>Choose which prayers alert you, and get a reminder before each one. It all works offline. On Android you can pick the short or the full Azan.</span></button>
+                    <button type="button" role="tab" id="t-tracker" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-img="tracker" data-alt="Prayer analysis with a gold badge for 46 days of all five prayers"><b>Prayer tracker</b><span>Tick off each prayer and see how your weeks look. You can pause your streak during your period and pick up where you left off.</span></button>
+                    <button type="button" role="tab" id="t-quran" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-img="quran" data-alt="Quran page with reading progress in Al-Kahf"><b>Quran</b><span>Read and listen, set a khatm goal, and download the text or recitations for when you have no signal.</span></button>
+                    <button type="button" role="tab" id="t-qibla" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-img="qibla" data-alt="Qibla compass pointing to 295 degrees"><b>Qibla</b><span>A compass that points to the Kaaba from wherever you are standing. From Colombo that is 295°.</span></button>
+                    <button type="button" role="tab" id="t-calendar" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-img="calendar" data-alt="Prayer calendar for December 2026 with Hijri dates"><b>Calendar</b><span>Hijri dates, Islamic days and Sunnah fasts, next to the prayers you have logged.</span></button>
+                </div>
+                <div class="phone" id="tour-panel" role="tabpanel" aria-labelledby="t-home"><img id="tour-img" src="./img/home.webp" alt="Home screen with a countdown to Asr and today's prayers" width="640" height="1391" loading="lazy"></div>
+            </div>
+        </section>
 
-                districtSelect.addEventListener('change', () => updateUI());
+        <section class="glance" id="apple-watch" aria-labelledby="glance-h">
+            <div class="wrap">
+                <div class="lead">
+                    <h2 id="glance-h">On your wrist and your Home Screen</h2>
+                    <p>The Apple Watch app shows the next prayer under a sky that changes through the day. Mark a prayer or count your dhikr without taking out your phone.</p>
+                </div>
+                <div class="watches">
+                    <div class="watch"><img src="./img/watch-noon.webp" alt="Apple Watch at midday: Asr at 3:33, in 2 hours 55 minutes" width="416" height="496" loading="lazy"></div>
+                    <div class="watch"><img src="./img/watch-sunset.webp" alt="Apple Watch before sunset: Maghrib at 6:03, in 55 minutes" width="416" height="496" loading="lazy"></div>
+                    <div class="watch"><img src="./img/watch-night.webp" alt="Apple Watch at night: Fajr at 4:56, in 9 hours 16 minutes" width="416" height="496" loading="lazy"></div>
+                    <div class="watch"><img src="./img/watch-tasbih.webp" alt="Tasbih on Apple Watch showing 21 of 33" width="416" height="496" loading="lazy"></div>
+                </div>
+                <div class="widgets" id="widgets">
+                    <img class="wide" src="./img/w-garden-medium.webp" alt="Garden widget with a flowering tree" width="720" height="336" loading="lazy">
+                    <img src="./img/w-countdown.webp" alt="Countdown widget: 1 hour 24 minutes until Maghrib" width="400" height="400" loading="lazy">
+                    <img class="wide" src="./img/w-schedule.webp" alt="Widget with all of today's prayer times" width="720" height="336" loading="lazy">
+                    <img src="./img/w-prayer-times-small.webp" alt="Next prayer widget showing Maghrib at 6:23 PM" width="400" height="400" loading="lazy">
+                    <img class="wide" src="./img/w-streak-medium.webp" alt="Streak widget showing 12 days" width="720" height="336" loading="lazy">
+                </div>
+                <p class="also">Widgets for the Home Screen on iPhone and Android, and for the Lock Screen on iPhone.</p>
+            </div>
+        </section>
 
-                // Set default district to Colombo if not stored
-                if (!districtSelect.value) districtSelect.value = 'colombo';
+        <section class="wrap reviews" aria-labelledby="reviews-h">
+            <h2 id="reviews-h">Rated 4.7 on the App Store and 4.8 on Google Play</h2>
+            <p class="note">From 905 ratings on the App Store in Sri Lanka and 698 on Google Play, as of 29 December 2026.</p>
+            <div class="quotes">
+                <blockquote><p>The prayer times are accurate, and the azan reminders help me stay on time with my prayers.</p><cite>Muhaa_kaz, App Store</cite></blockquote>
+                <blockquote><p>Both the Qibla finder and the prayer times are spot-on for our region…</p><cite>Umm Haarun, App Store</cite></blockquote>
+                <blockquote><p>Accurate prayer times, clean interface, and no ads — it truly creates a peaceful experience.</p><cite>Ashsaree, App Store</cite></blockquote>
+            </div>
+        </section>
 
-                updateUI();
-                updateSEOMeta();
-                startTimer();
-            } catch (error) {
-                console.error('Error loading prayer data:', error);
-                showPrayerDataError();
-            }
-        }
+        <!-- districts:start (build-pages.py) -->
+        <nav class="places" id="districts" aria-labelledby="places-h">
+            <div class="wrap">
+                <h2 id="places-h">Full timetable for your district</h2>
+                <ul>
+                <li><a href="./ampara/">Ampara</a></li>
+                <li><a href="./anuradhapura/">Anuradhapura</a></li>
+                <li><a href="./badulla/">Badulla</a></li>
+                <li><a href="./batticaloa/">Batticaloa</a></li>
+                <li><a href="./colombo/">Colombo</a></li>
+                <li><a href="./dehiaththakandiya/">Dehiaththakandiya</a></li>
+                <li><a href="./galle/">Galle</a></li>
+                <li><a href="./gampaha/">Gampaha</a></li>
+                <li><a href="./hambantota/">Hambantota</a></li>
+                <li><a href="./jaffna/">Jaffna</a></li>
+                <li><a href="./kalutara/">Kalutara</a></li>
+                <li><a href="./kandy/">Kandy</a></li>
+                <li><a href="./kegalle/">Kegalle</a></li>
+                <li><a href="./kilinochchi/">Kilinochchi</a></li>
+                <li><a href="./kurunegala/">Kurunegala</a></li>
+                <li><a href="./mannar/">Mannar</a></li>
+                <li><a href="./matale/">Matale</a></li>
+                <li><a href="./matara/">Matara</a></li>
+                <li><a href="./monaragala/">Monaragala</a></li>
+                <li><a href="./mullaitivu/">Mullaitivu</a></li>
+                <li><a href="./nallur/">Nallur</a></li>
+                <li><a href="./nuwara-eliya/">Nuwara Eliya</a></li>
+                <li><a href="./polonnaruwa/">Polonnaruwa</a></li>
+                <li><a href="./puttalam/">Puttalam</a></li>
+                <li><a href="./ratnapura/">Ratnapura</a></li>
+                <li><a href="./trincomalee/">Trincomalee</a></li>
+                <li><a href="./vavuniya/">Vavuniya</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- districts:end -->
 
-        function updateDisplayDate() {
-            const dateEl = document.getElementById('display-date');
-            if (!dateEl) return;
+        <section class="wrap questions" id="questions" aria-labelledby="questions-h">
+            <h2 id="questions-h">Questions</h2>
+            <div>
+                <details open><summary>Where do the prayer times come from?</summary><p>From the timetables published by the All Ceylon Jamiyyathul Ulama (ACJU). The app and this page use the same times.</p></details>
+                <details><summary>Are the 2027 times ready?</summary><p>Yes. ACJU confirmed that its 2026 timetable also applies to 2027, so the app and this page already cover the whole year.</p></details>
+                <details><summary>Which places are covered?</summary><p>All 25 districts of Sri Lanka, with Nallur and Dehiaththakandiya listed separately. Districts in the same ACJU zone share the same times.</p></details>
+                <details><summary>Is the app free?</summary><p>Yes, and it has no ads. If you want to help keep it going, you can choose to support it from inside the app.</p></details>
+                <details><summary>Does it work without internet?</summary><p>Prayer times, reminders and the Qibla compass work offline. For the Quran, download the text or recitations first.</p></details>
+                <details><summary>I'm changing phones. Will I lose my streak?</summary><p>No, if you back up first. Save your prayers, streak, Quran progress and settings to your own iCloud or Google Drive, then restore them on the new phone.</p></details>
+            </div>
+        </section>
+    </main>
 
-            const now = new Date();
-            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
-            dateEl.textContent = now.toLocaleDateString('en-LK', options);
-        }
+    <footer class="end">
+        <div class="wrap">
+            <h2>Take it with you</h2>
+            <div class="stores">
+                <a class="store" href="https://apps.apple.com/lk/app/sri-lanka-prayer-times-azan/id6758813401"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.6734 7.2221C10.7974 7.2221 9.44138 6.2261 8.01338 6.2621C6.12938 6.2861 4.40138 7.3541 3.42938 9.0461C1.47338 12.4421 2.92538 17.4581 4.83338 20.2181C5.76938 21.5621 6.87338 23.0741 8.33738 23.0261C9.74138 22.9661 10.2694 22.1141 11.9734 22.1141C13.6654 22.1141 14.1454 23.0261 15.6334 22.9901C17.1454 22.9661 18.1054 21.6221 19.0294 20.2661C20.0974 18.7061 20.5414 17.1941 20.5654 17.1101C20.5294 17.0981 17.6254 15.9821 17.5894 12.6221C17.5654 9.8141 19.8814 8.4701 19.9894 8.4101C18.6694 6.4781 16.6414 6.2621 15.9334 6.2141C14.0854 6.0701 12.5374 7.2221 11.6734 7.2221ZM14.7934 4.3901C15.5734 3.4541 16.0894 2.1461 15.9454 0.850098C14.8294 0.898098 13.4854 1.5941 12.6814 2.5301C11.9614 3.3581 11.3374 4.6901 11.5054 5.9621C12.7414 6.0581 14.0134 5.3261 14.7934 4.3901Z"/></svg><span>Get it for</span> iPhone</a>
+                <a class="store" href="https://play.google.com/store/apps/details?id=lk.usamanaufer.srilankaprayertime"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.60972 1.81396L13.793 12L3.61082 22.1864C3.41776 22.1048 3.24866 21.962 3.13555 21.7667C3.0474 21.6144 3.00098 21.4416 3.00098 21.2656V2.73453C3.00098 2.32109 3.25188 1.96625 3.60972 1.81396ZM14.5 12.707L16.802 15.009L5.86498 21.342L14.5 12.707ZM17.699 9.50896L20.5061 11.1347C20.9841 11.4114 21.1473 12.0232 20.8705 12.5011C20.783 12.6523 20.6574 12.778 20.5061 12.8655L17.698 14.491L15.207 12L17.699 9.50896ZM5.86498 2.65796L16.803 8.98996L14.5 11.293L5.86498 2.65796Z"/></svg><span>Get it for</span> Android</a>
+            </div>
+            <div class="end-links">
+                <p>Made in Sri Lanka by Tea Podu</p>
+                <a href="./privacy/">Privacy policy</a>
+                <a href="mailto:contact@usamanaufer.online">Contact</a>
+                <a href="../../">More apps</a>
+            </div>
+        </div>
+    </footer>
 
-        function showPrayerDataError() {
-            const nextPrayerName = document.getElementById('next-prayer-name');
-            const countdown = document.getElementById('prayer-countdown');
-            const dateEl = document.getElementById('display-date');
-
-            if (nextPrayerName) nextPrayerName.textContent = 'Unavailable';
-            if (countdown) countdown.textContent = 'Try again soon';
-            if (dateEl) dateEl.textContent = 'Prayer data could not load';
-
-            document.querySelectorAll('.prayer-item .p-time').forEach(el => {
-                el.textContent = '--:--';
-            });
-        }
-
-        function updateUI() {
-            if (!prayerData) {
-                updateDisplayDate();
-                return;
-            }
-
-            const districtId = document.getElementById('district-select').value;
-            const district = prayerData.districts.find(d => d.id === districtId);
-            if (!district) {
-                showPrayerDataError();
-                return;
-            }
-
-            const now = new Date();
-            const month = now.getMonth() + 1;
-            const day = now.getDate();
-
-            const times = district.prayer_times[month][day];
-            if (!times) {
-                showPrayerDataError();
-                return;
-            }
-
-            // Update Grid
-            for (const [id, time] of Object.entries(times)) {
-                const item = document.querySelector(`.prayer-item[data-prayer="${id}"]`);
-                if (item) {
-                    item.querySelector('.p-time').textContent = time;
-                }
-            }
-
-            updateDisplayDate();
-
-            updateNextPrayer(times);
-        }
-
-        function parseTime(timeStr) {
-            const now = new Date();
-            const [time, modifier] = timeStr.split(' ');
-            let [hours, minutes] = time.split(':');
-
-            if (hours === '12') hours = '00';
-            if (modifier === 'PM') hours = parseInt(hours, 10) + 12;
-
-            const timeDate = new Date(now.getTime());
-            timeDate.setHours(parseInt(hours, 10), parseInt(minutes, 10), 0, 0);
-            return timeDate;
-        }
-
-        function updateNextPrayer(times) {
-            const now = new Date();
-            const prayerOrder = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];
-            let nextPrayer = null;
-            let nextPrayerTime = null;
-
-            for (const p of prayerOrder) {
-                const pTime = parseTime(times[p]);
-                if (pTime > now) {
-                    nextPrayer = p;
-                    nextPrayerTime = pTime;
-                    break;
-                }
-            }
-
-            // Handle case after Isha (Next prayer is Fajr tomorrow)
-            if (!nextPrayer) {
-                nextPrayer = 'fajr';
-                // Simplified for the demo, would actually need tomorrow's times
-                const tomorrow = new Date();
-                tomorrow.setDate(tomorrow.getDate() + 1);
-                nextPrayerTime = parseTime(times['fajr']);
-                nextPrayerTime.setDate(nextPrayerTime.getDate() + 1);
-            }
-
-            document.getElementById('next-prayer-name').textContent = nextPrayer.charAt(0).toUpperCase() + nextPrayer.slice(1);
-
-            // Update Active Class in Grid
-            document.querySelectorAll('.prayer-item').forEach(el => el.classList.remove('active'));
-            const activeItem = document.querySelector(`.prayer-item[data-prayer="${nextPrayer}"]`);
-            if (activeItem) activeItem.classList.add('active');
-
-            updateCountdown(nextPrayerTime);
-        }
-
-        function updateCountdown(targetTime) {
-            const now = new Date();
-            const diff = targetTime - now;
-
-            if (diff <= 0) {
-                updateUI();
-                return;
-            }
-
-            const h = Math.floor(diff / 3600000);
-            const m = Math.floor((diff % 3600000) / 60000);
-            const s = Math.floor((diff % 60000) / 1000);
-
-            document.getElementById('prayer-countdown').textContent =
-                `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
-        }
-
-        let lastRenderDay = new Date().getDate();
-
-        function startTimer() {
-            if (timerInterval) clearInterval(timerInterval);
-            timerInterval = setInterval(() => {
-                const now = new Date();
-                const currentDay = now.getDate();
-
-                // Check for midnight rollover
-                if (currentDay !== lastRenderDay) {
-                    lastRenderDay = currentDay;
-                    updateUI(); // Refresh grid
-                    updateSEOMeta(); // Update SEO date
-                }
-
-                const districtId = document.getElementById('district-select').value;
-                const district = prayerData.districts.find(d => d.id === districtId);
-                const times = district.prayer_times[now.getMonth() + 1][now.getDate()];
-                updateNextPrayer(times);
-            }, 1000);
-        }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initPrayerTimes);
-        } else {
-            initPrayerTimes();
-        }
-
-        function initMotion() {
-            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            const revealEls = document.querySelectorAll('.reveal');
-
-            document.querySelectorAll('.included-grid article').forEach((item, index) => {
-                item.style.setProperty('--item-index', index);
-            });
-
-            if (reduceMotion || !('IntersectionObserver' in window)) {
-                revealEls.forEach(el => el.classList.add('is-visible'));
-                return;
-            }
-
-            const revealObserver = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (!entry.isIntersecting) return;
-                    entry.target.classList.add('is-visible');
-                    observer.unobserve(entry.target);
-                });
-            }, {
-                root: null,
-                threshold: 0.18,
-                rootMargin: '0px 0px -10% 0px'
-            });
-
-            revealEls.forEach(el => revealObserver.observe(el));
-        }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initMotion);
-        } else {
-            initMotion();
-        }
-
-
-        // Mission Modal
-        function openMissionModal() {
-            const modal = document.getElementById('mission-modal');
-            if (modal) {
-                modal.classList.add('open');
-                modal.setAttribute('aria-hidden', 'false');
-                document.body.style.overflow = 'hidden';
-            }
-        }
-
-        function closeMissionModal() {
-            const modal = document.getElementById('mission-modal');
-            if (modal) {
-                modal.classList.remove('open');
-                modal.setAttribute('aria-hidden', 'true');
-                document.body.style.overflow = '';
-            }
-        }
-
-        // Close on Escape
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeMissionModal();
-            }
-        });
-
-        function updateSEOMeta() {
-            const districtId = document.getElementById('district-select').value;
-            const districtName = districtId.charAt(0).toUpperCase() + districtId.slice(1).replace('-', ' ');
-            const now = new Date();
-            const dateStr = now.toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' });
-
-            // Dynamic Title
-            const title = `${districtName} Prayer Times Today — Apple Watch App Available | SL Prayer Times`;
-            document.title = title;
-
-            // Dynamic Meta Description
-            const description = `Major update: Apple Watch app is now available. Get accurate prayer times for ${districtName}, Sri Lanka today (${dateStr}) with verified ACJU timings.`;
-            const metaDesc = document.querySelector('meta[name="description"]');
-            if (metaDesc) metaDesc.setAttribute('content', description);
-
-            // Update Open Graph
-            const ogTitle = document.querySelector('meta[property="og:title"]');
-            if (ogTitle) ogTitle.setAttribute('content', title);
-
-            const ogDesc = document.querySelector('meta[property="og:description"]');
-            if (ogDesc) ogDesc.setAttribute('content', description);
-
-            // Update Twitter
-            const twTitle = document.querySelector('meta[property="twitter:title"]');
-            if (twTitle) twTitle.setAttribute('content', title);
-        }
-
-        const districtSelect = document.getElementById('district-select');
-        if (districtSelect) districtSelect.addEventListener('change', updateSEOMeta);
-    </script>
+    <script src="./site.js"></script>
 </body>
 
 </html>
