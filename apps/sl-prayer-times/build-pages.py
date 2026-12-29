@@ -102,7 +102,7 @@ def page(p):
     top = top.replace('id="pick-name" aria-hidden="true">Colombo', f'id="pick-name" aria-hidden="true">{name}')
     top = top.replace('<option value="colombo">Colombo</option>', f'<option value="{p["id"]}">{name}</option>')
     top = top.replace('class="brand" href="./"', 'class="brand" href="../"').replace('"./img/', '"../img/')
-    bottom = footer.replace('href="../../"', 'href="../../../"').replace('"./privacy/"', '"../privacy/"')
+    bottom = footer.replace('href="../../"', 'href="../../../"').replace('"./privacy/"', '"../privacy/"').replace('"./story/"', '"../story/"')
 
     title = f"{name} Prayer Times Today and Full Year | ACJU Timetable"
     about = f"Today's Fajr, Dhuhr, Asr, Maghrib and Isha times in {name}, Sri Lanka, with the full ACJU timetable for 2026 and 2027. Qibla from {name}: {bearing}°."
@@ -202,7 +202,7 @@ assert block in main, "district markers missing from index.html"
 write("index.html", main)
 
 today = datetime.date.today().isoformat()
-urls = [SITE, SITE + "times/"] + [f"{SITE}{p['slug']}/" for p in places]
+urls = [SITE, SITE + "story/", SITE + "times/"] + [f"{SITE}{p['slug']}/" for p in places]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + "".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{today}</lastmod>\n  </url>\n" for u in urls) + "</urlset>\n")
 print(len(places), "district pages,", len(urls), "sitemap addresses")

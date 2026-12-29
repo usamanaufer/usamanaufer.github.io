@@ -221,6 +221,31 @@ tr.off { display: none; }
 .bar + .policy + .end { padding-top: 32px; }
 .bar + .policy + .end .end-links { margin-top: 0; }
 
+/* Maker and story */
+.maker { display: grid; grid-template-columns: 220px 1fr 130px; gap: clamp(28px, 5vw, 64px); align-items: center; padding-bottom: var(--gap); }
+.maker p { margin-top: 16px; max-width: 38rem; color: var(--soft); }
+.maker a { color: var(--teal); font-weight: 600; }
+.portrait { border-radius: 18px; }
+.podu { mix-blend-mode: multiply; }
+.story { display: grid; grid-template-columns: minmax(0, 42rem) 240px; justify-content: space-between; gap: 56px; padding-block: clamp(48px, 7vw, 96px) var(--gap); }
+.story h1 { font-size: clamp(2.5rem, 5.4vw, 4.2rem); text-wrap: balance; }
+.story article h2 { font-size: 1.9rem; margin-top: 2.8rem; }
+.story article p { margin-top: 1.1rem; font-size: 1.2rem; line-height: 1.62; }
+.story article .byline { color: var(--soft); font-size: 1.05rem; }
+.story article .opening { font-size: 1.5rem; line-height: 1.45; margin-top: 2.2rem; }
+.story .store { background: var(--ink); color: #fff; }
+.story .store:hover { background: var(--teal); }
+.story .stores { margin-top: 2.4rem; }
+.growth { margin: 1.6rem 0 0; border-bottom: 1px solid var(--line); }
+.growth div { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 12px 0; border-top: 1px solid var(--line); }
+.growth dd { margin: 0; font-size: 1.9rem; font-weight: 600; }
+.author { font-size: 1.05rem; }
+.author h2 { font-size: 1.45rem; margin-top: 18px; }
+.author p { margin-top: 8px; color: var(--soft); }
+.author .podu { width: 110px; margin-top: 28px; }
+.bar + .story + .end { padding-top: 32px; }
+.bar + .story + .end .end-links { margin-top: 0; }
+
 /* Reviews and questions */
 .reviews { padding-block: var(--gap); }
 .reviews h2 { max-width: 17em; }
@@ -248,6 +273,9 @@ details p { padding: 0 48px 22px 0; color: var(--soft); max-width: 42rem; }
     .next { text-align: left; padding: 0; font-size: 1.1rem; }
     .trio { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(74vw, 300px); overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -20px; padding-inline: 20px; scroll-padding: 20px; }
     .trio article { scroll-snap-align: start; }
+    .maker, .story { grid-template-columns: minmax(0, 1fr); }
+    .maker .portrait, .author .portrait { width: 180px; }
+    .maker .podu { width: 110px; }
     .ramadan-in, .tour, .questions { grid-template-columns: minmax(0, 1fr); }
     .tour .phone { width: min(300px, 82%); margin-inline: auto; grid-row: 1; }
     .tour-list button { padding: 15px 0; }
