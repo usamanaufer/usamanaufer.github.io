@@ -128,7 +128,7 @@ h1 { font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 600; line-height: 1.04; l
 .today-times { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid rgba(255, 255, 255, .22); }
 .today-times li { padding: 16px 0 12px; display: grid; gap: 2px; }
 .today-times b { font-size: clamp(1.35rem, 2.3vw, 1.9rem); font-weight: 600; line-height: 1.15; }
-.today-times .is-next { color: var(--gold); box-shadow: 0 -3px var(--gold); }
+.today-times .is-next { color: var(--gold); box-shadow: inset 0 3px var(--gold); }
 .hint { min-height: 32px; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; font-size: 1rem; color: rgba(255, 255, 255, .78); }
 .hint button { background: none; border: 0; padding: 4px 0; text-decoration: underline; color: #fff; text-underline-offset: .2em; }
 
