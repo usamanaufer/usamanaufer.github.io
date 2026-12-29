@@ -209,6 +209,18 @@ tr.off { display: none; }
 .places a { display: block; padding: 7px 0; font-size: 1.2rem; text-decoration-color: transparent; }
 .places a:hover { text-decoration-color: currentColor; }
 
+/* Privacy policy */
+.bar { background: #0a4549; color: #fff; }
+.policy { padding-block: clamp(48px, 7vw, 88px) var(--gap); }
+.policy > * { max-width: 42rem; }
+.policy h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.policy h2 { font-size: 1.6rem; margin-top: 2.4rem; }
+.policy p, .policy ul { margin-top: .8rem; }
+.policy ul { padding-left: 1.2rem; }
+.policy li { margin-top: .4rem; }
+.bar + .policy + .end { padding-top: 32px; }
+.bar + .policy + .end .end-links { margin-top: 0; }
+
 /* Reviews and questions */
 .reviews { padding-block: var(--gap); }
 .reviews h2 { max-width: 17em; }
